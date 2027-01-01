@@ -1,0 +1,8 @@
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\EmbeddedAttribute.cs
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\MediaLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\MediaLib.AssemblyInfoInputs.cache
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\MediaLib.AssemblyInfo.cs
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\MediaLib.csproj.CoreCompileInputs.cache
+C:\Users\Ramzi Borgi\Desktop\MediaLib-main\obj\Debug\net10.0\MediaLib.MvcApplicationPartsAssemblyInfo.cache

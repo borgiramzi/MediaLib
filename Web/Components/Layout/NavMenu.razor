@@ -1,0 +1,134 @@
+﻿@inject NavigationManager Nav
+@inject JwtAuthStateProvider AuthStateProvider
+
+<header class="top-navbar">
+    <div class="navbar-inner">
+        <a class="brand" href="" @onclick="Close">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21zM4 5.5v15M8 7h8M8 11h8"/></svg>
+            </span>
+            <span class="brand-copy">
+                <strong>MediaLib</strong>
+                <small>Médiathèque municipale</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="@IsOpen" @onclick="Toggle">
+            @if (IsOpen)
+            {
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            }
+            else
+            {
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            }
+        </button>
+
+        <div class="navbar-menu @(IsOpen ? "is-open" : null)">
+            <nav class="nav-links" aria-label="Navigation principale">
+                <NavLink class="nav-link" href="" Match="NavLinkMatch.All" @onclick="Close">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+                    <span>Accueil</span>
+                </NavLink>
+                <NavLink class="nav-link" href="catalogue" @onclick="Close">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21zM4 5.5v15M8 7h8M8 11h8"/></svg>
+                    <span>Catalogue</span>
+                </NavLink>
+
+                <AuthorizeView>
+                    <Authorized>
+                        <NavLink class="nav-link" href="mes-emprunts" @onclick="Close">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 7h6M9 11h6"/></svg>
+                            <span>Mes emprunts</span>
+                        </NavLink>
+                        <NavLink class="nav-link" href="profil" @onclick="Close">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 8a7 7 0 0 0-14 0"/></svg>
+                            <span>Profil</span>
+                        </NavLink>
+                    </Authorized>
+                </AuthorizeView>
+
+                <AuthorizeView Roles="Bibliothecaire,Admin">
+                    <Authorized>
+                        <NavLink class="nav-link" href="gestion/livres" @onclick="Close">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg>
+                            <span>Gestion catalogue</span>
+                        </NavLink>
+                        <NavLink class="nav-link" href="suivi-emprunts" @onclick="Close">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+                            <span>Suivi emprunts</span>
+                        </NavLink>
+                    </Authorized>
+                </AuthorizeView>
+
+                <AuthorizeView Roles="Admin">
+                    <Authorized>
+                        <NavLink class="nav-link" href="admin/utilisateurs" @onclick="Close">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            <span>Administration</span>
+                        </NavLink>
+                    </Authorized>
+                </AuthorizeView>
+            </nav>
+
+            <AuthorizeView>
+                <Authorized Context="authContext">
+                    <div class="account-actions">
+                        <div class="account-summary">
+                            <span class="account-email">@(authContext.User.FindFirst("email")?.Value ?? authContext.User.Identity?.Name)</span>
+                            <span class="account-role">@PrimaryRole(authContext.User)</span>
+                        </div>
+                        <a class="profile-button" href="profil" aria-label="Voir mon profil" @onclick="Close">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 8a7 7 0 0 0-14 0"/></svg>
+                        </a>
+                        <button class="logout-button" type="button" @onclick="HandleLogout">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3M14 3h7v18h-7"/></svg>
+                            <span>Déconnexion</span>
+                        </button>
+                    </div>
+                </Authorized>
+                <NotAuthorized>
+                    <div class="account-actions guest-actions">
+                        <NavLink class="login-button" href="@LoginUrl" @onclick="Close">Connexion</NavLink>
+                        <NavLink class="register-button" href="inscription" @onclick="Close">Inscription</NavLink>
+                    </div>
+                </NotAuthorized>
+            </AuthorizeView>
+        </div>
+    </div>
+</header>
+
+@code {
+    [Parameter] public bool IsOpen { get; set; }
+    [Parameter] public EventCallback ToggleNav { get; set; }
+    [Parameter] public EventCallback CloseNav { get; set; }
+
+    private async Task Toggle() => await ToggleNav.InvokeAsync();
+    private async Task Close() => await CloseNav.InvokeAsync();
+
+    private string LoginUrl
+    {
+        get
+        {
+            var relative = Nav.ToBaseRelativePath(Nav.Uri);
+            var returnUrl = string.IsNullOrWhiteSpace(relative) ? "/" : "/" + relative.TrimStart('/');
+            return $"connexion?returnUrl={Uri.EscapeDataString(returnUrl)}";
+        }
+    }
+
+    private static string PrimaryRole(ClaimsPrincipal user)
+    {
+        var roles = user.FindAll(ClaimTypes.Role).Select(c => c.Value).ToList();
+        var role = roles
+            .FirstOrDefault(r => r is "Admin" or "Bibliothecaire");
+
+        return role ?? roles.FirstOrDefault() ?? "Utilisateur";
+    }
+
+    private async Task HandleLogout()
+    {
+        await Close();
+        await AuthStateProvider.LogoutAsync();
+        Nav.NavigateTo("/", forceLoad: false);
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "WE8bxLU+X78=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ramzi Borgi\\Desktop\\MediaLib-main\\MediaLib.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ramzi Borgi\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.16\\microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

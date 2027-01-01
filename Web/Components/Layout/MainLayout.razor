@@ -1,0 +1,47 @@
+﻿@inherits LayoutComponentBase
+@inject JwtAuthStateProvider AuthState
+
+<div class="app-shell">
+    <NavMenu IsOpen="_navOpen" ToggleNav="ToggleNav" CloseNav="CloseNav" />
+
+    <main class="main-content">
+        <article class="page-content">
+            <ErrorBoundary @ref="_errorBoundary">
+                <ChildContent>
+                    @Body
+                </ChildContent>
+                <ErrorContent Context="ex">
+                    <div class="alert alert-danger mt-3">
+                        <h5>Une erreur inattendue s'est produite.</h5>
+                        <p class="mb-2">@ex.Message</p>
+                        <button class="btn btn-sm btn-outline-danger" @onclick="Recover">Réessayer</button>
+                    </div>
+                </ErrorContent>
+            </ErrorBoundary>
+        </article>
+    </main>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    Une erreur s'est produite.
+    <a href="" class="reload">Recharger</a>
+    <a class="dismiss">🗙</a>
+</div>
+
+@code {
+    private ErrorBoundary? _errorBoundary;
+    private bool _navOpen;
+
+    private void ToggleNav() => _navOpen = !_navOpen;
+    private void CloseNav() => _navOpen = false;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender)
+            return;
+
+        await AuthState.HydrateFromBrowserAsync();
+    }
+
+    private void Recover() => _errorBoundary?.Recover();
+}

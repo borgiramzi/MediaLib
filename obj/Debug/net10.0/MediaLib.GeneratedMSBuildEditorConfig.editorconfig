@@ -1,0 +1,104 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = MediaLib
+build_property.RootNamespace = MediaLib
+build_property.ProjectDir = C:\Users\Ramzi Borgi\Desktop\MediaLib-main\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 10.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Ramzi Borgi\Desktop\MediaLib-main
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcQXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Layout/AuthorizeContent.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcTGF5b3V0XEF1dGhvcml6ZUNvbnRlbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Layout/RedirectToLogin.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcTGF5b3V0XFJlZGlyZWN0VG9Mb2dpbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/AdminUtilisateurs.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcQWRtaW5VdGlsaXNhdGV1cnMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/BookReturnActions.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcQm9va1JldHVybkFjdGlvbnMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/Catalogue.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcQ2F0YWxvZ3VlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/Connexion.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcQ29ubmV4aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/GestionEmprunts.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcR2VzdGlvbkVtcHJ1bnRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/GestionLivres.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcR2VzdGlvbkxpdnJlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/Inscription.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcSW5zY3JpcHRpb24ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/LivreDetail.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcTGl2cmVEZXRhaWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/MesEmprunts.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcTWVzRW1wcnVudHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/NotFound.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcTm90Rm91bmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/Profil.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcUHJvZmlsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Pages/SuiviEmprunts.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUGFnZXNcU3VpdmlFbXBydW50cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcUm91dGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcX0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcTGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-qgt6qaefkc
+
+[C:/Users/Ramzi Borgi/Desktop/MediaLib-main/Web/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = V2ViXENvbXBvbmVudHNcTGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-fyemb75n1d
